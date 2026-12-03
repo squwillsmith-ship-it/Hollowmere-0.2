@@ -61,6 +61,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 1
           name: hollowmere-qa-${{ github.sha }}
           path: |
             build/qa-*.log
@@ -107,6 +108,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 1
           name: hollowmere-windows-headless-${{ github.sha }}
           path: |
             build/qa-*.log
