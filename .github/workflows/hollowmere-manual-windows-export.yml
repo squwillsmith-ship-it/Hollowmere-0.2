@@ -54,6 +54,7 @@ jobs:
         if: success()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 1
           name: hollowmere-windows-candidate-${{ github.sha }}
           path: |
             build/Hollowmere-Windows-Brinewick-Engineering.zip
@@ -64,6 +65,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 1
           name: hollowmere-windows-export-error-${{ github.sha }}
           path: build/*.log
           if-no-files-found: warn
